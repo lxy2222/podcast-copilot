@@ -1,0 +1,38 @@
+id: richang_chongqi
+name: 日常重启
+language: zh-CN
+format: casual_conversation
+description: 两位朋友围绕日常、工作与生活变化的轻松对谈播客。
+source:
+  web_url: ""
+  rss_url: ""
+  last_synced_at: ""
+hosts:
+  - 小宇
+  - 储储
+target_duration_min:
+  min: 40
+  max: 60
+style:
+  tone: 自然、真实、朋友聊天
+  editing_level: moderate
+  preserve:
+    - 自然的笑声
+    - 有趣的抢话与默契重复
+    - 不同的观点和立场
+    - 真实的情绪变化
+  reduce:
+    - 重复的观点表达
+    - 过长的抽象讨论
+    - 无意义的口头语
+  remove:
+    - 设备调试与试音
+    - 明确要求剪掉的内容
+    - 失败的重复录制
+audio:
+  denoise: gentle
+  balance_voices: true
+recent_episodes_summary: []
+locked_fields:
+  - style.preserve
+  - style.remove

@@ -1,0 +1,32 @@
+id: conversation
+name: 双人聊天模板
+language: zh-CN
+format: casual_conversation
+description: 通用双人/多人闲聊类播客模板。
+source:
+  web_url: ""
+  rss_url: ""
+  last_synced_at: ""
+hosts: []
+target_duration_min:
+  min: 35
+  max: 60
+style:
+  tone: 轻松、真诚、有对话感
+  editing_level: moderate
+  preserve:
+    - 自然笑声与互动化学反应
+    - 有趣的观点交锋
+  reduce:
+    - 绕圈子的重复论述
+    - 过长停顿和无意义口癖
+  remove:
+    - 试音与设备故障
+    - 明确要求重录的废段
+audio:
+  denoise: gentle
+  balance_voices: true
+recent_episodes_summary: []
+locked_fields:
+  - style.preserve
+  - style.remove

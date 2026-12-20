@@ -1,0 +1,32 @@
+id: interview
+name: 人物访谈模板
+language: zh-CN
+format: interview
+description: 主持人与嘉宾深度对谈类播客模板。
+source:
+  web_url: ""
+  rss_url: ""
+  last_synced_at: ""
+hosts: []
+target_duration_min:
+  min: 45
+  max: 90
+style:
+  tone: 深度、克制、突出嘉宾故事
+  editing_level: light
+  preserve:
+    - 嘉宾关键情绪与有价值的沉默停顿
+    - 完整个人经历与细节案例
+  reduce:
+    - 主持人过长的铺垫与打断
+    - 重复提问
+  remove:
+    - 设备调试与中断杂音
+    - 嘉宾要求删去的口误
+audio:
+  denoise: gentle
+  balance_voices: true
+recent_episodes_summary: []
+locked_fields:
+  - style.preserve
+  - style.remove

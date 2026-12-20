@@ -1,0 +1,31 @@
+id: solo
+name: 单人知识分享模板
+language: zh-CN
+format: solo
+description: 单主播口播、书评或知识科普类播客模板。
+source:
+  web_url: ""
+  rss_url: ""
+  last_synced_at: ""
+hosts: []
+target_duration_min:
+  min: 15
+  max: 35
+style:
+  tone: 清晰、紧凑、高信息密度
+  editing_level: tight
+  preserve:
+    - 核心论点、金句与结构转折
+  reduce:
+    - 反复解释同一概念
+    - 频繁的口头禅与长气口
+  remove:
+    - 念错重来
+    - 翻稿与试音片段
+audio:
+  denoise: standard
+  balance_voices: false
+recent_episodes_summary: []
+locked_fields:
+  - style.preserve
+  - style.remove
